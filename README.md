@@ -1,6 +1,6 @@
 # Hola, soy Fernando
 
-Data Engineer con más de cuatro años en Databricks, Microsoft Fabric y BigQuery. Armo pipelines por capas, automatizo procesos con Power Automate y n8n, y conozco prácticas de calidad de datos y DataOps.
+Data Engineer con más de cuatro años en Databricks, Microsoft Fabric y BigQuery. Armo pipelines por capas, automatizo procesos con Power Automate y n8n, y hago controles de calidad y reconciliaciones de conteos entre origen y capas.
 
 ## Proyectos personales
 
